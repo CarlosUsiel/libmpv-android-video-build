@@ -10,7 +10,7 @@ v_libass=0.17.5
 v_harfbuzz=14.6.0
 v_fribidi=1.0.17
 v_freetype=2-15-0
-v_mbedtls=3.6.7
+v_mbedtls=3.6.8
 v_dav1d=1.5.4
 v_libxml2=2.15.4
 v_ffmpeg=24e860f6d3c4f2ebae65ed7649e2a8860d512879
@@ -26,7 +26,7 @@ v_media_kit_android_helper=b768ce102cfa9b5ddec618bb939d689d1b0899fa
 v_gas_preprocessor=ac1836309c2e77023c228b7184485597286289d3
 
 ## Pinned commit SHAs for tag-based clones
-sha_mbedtls=068ff080b369adfac81509f9b57b2afabaf82dc5
+sha_mbedtls=82e69999f91126589a28b70dd75b69fbcabe2711
 sha_dav1d=54706fc6bc0cdecab7e9593974a4039cc038fca7
 sha_libxml2=96498992efa48d52b0e8b83058bd88dbdaf153c1
 sha_libvpx=d6eb9696aa72473c1a11d34d928d35a3acc0c9a9
